@@ -1,0 +1,32 @@
+{
+  "patient_info": {
+    "name": "Priya R. Sharma",
+    "age": 35,
+    "gender": "Female",
+    "id": 20250914
+  },
+  "conditions": [
+    {
+      "condition": "Hypertension",
+      "severity": "Mild",
+      "date_diagnosed": "2019"
+    }
+  ],
+  "medications": [
+    {
+      "name": "Amlodipine",
+      "dosage": "5 mg",
+      "frequency": "once daily",
+      "instructions": "Continue current medications"
+    },
+    {
+      "name": "Metoprolol",
+      "dosage": "50 mg",
+      "frequency": "once daily",
+      "instructions": "Continue current medications"
+    }
+  ],
+  "visit_date": "2025-09-10",
+  "doctor_name": "Dr. A. Menon",
+  "summary": "Routine follow-up for hypertension; continue current medications; consider uptitration if BP remains >140/90."
+}
